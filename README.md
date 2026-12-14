@@ -54,3 +54,6 @@ A web application for displaying weather-related information.
 - 💼 [LinkedIn](https://www.linkedin.com/in/lakshmi-sravya-vajja-9482b3456/)
 - 🌐 [Portfolio](https://portfolio-three-topaz-r7fm2gvab3.vercel.app/)
 - 💻 [GitHub](https://github.com/sravyavajja05)
+## 📄 Resume
+
+[Download My Resume](./Vajja-Lakshmi-Sravya-Resume.pdf)
